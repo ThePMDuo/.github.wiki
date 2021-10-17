@@ -6,6 +6,3 @@ We are a small team of two developers who have atleast 2 years of experience mak
 ### ℹ️ GITHUB PROFILES
 - AGTHARN: https://github.com/agtharn
 - cosmicnebula200: https://github.com/cosmicnebula200
-
-### ✅ Categories
-- 
