@@ -1,7 +1,7 @@
-# ⭐ Information on PMMP
+# Information on PMMP
 Server software for Minecraft: Bedrock Edition written in PHP.
 
-## [?] How to install PM4?
+## How to install PM4?
 PM4 is an in development branch of PMMP, expected to be released soon.
 
 ### Installing PM4 PHP Binary
